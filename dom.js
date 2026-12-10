@@ -1,0 +1,10 @@
+"use strict";
+console.log("Dom Accessing");
+var headingEl = document.querySelector("h1");
+var anchorEl = document.querySelector("a");
+var anchorElClass = document.querySelector(".anchor-class");
+var headingElClass = document.querySelector(".heading-class");
+console.log(headingEl?.textContent);
+console.log(anchorEl?.href);
+console.log(anchorElClass?.href);
+console.log(headingElClass?.classList);
